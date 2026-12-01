@@ -12,6 +12,7 @@ public class Main {
         System.out.println("learning2");
 
         System.out.println("learning3");
+        System.out.println("args = " + Arrays.toString(args));
 
 //        1、git add src\Main.java
 //        2、git commit --amend -m "chore: 验证提交流程1201"
