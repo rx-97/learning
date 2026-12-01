@@ -17,4 +17,5 @@
 
 ```bash
 javac -encoding UTF-8 -d out src/Main.java
-java -cp out Main```
+java -cp out Main
+```
