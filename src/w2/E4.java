@@ -1,7 +1,5 @@
 package w2;
 
-import java.util.Arrays;
-
 public class E4 {
     public static void main(String[] args) {
         double d = 3.99;

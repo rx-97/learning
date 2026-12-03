@@ -1,6 +1,5 @@
 package w2;                    // 对应 src/w2/ 目录
 
-import java.util.Arrays;
 import java.util.Scanner;
 
 
@@ -16,7 +15,6 @@ public class E3 {            // 对应 Day1.java
 
         System.out.printf("面积：%.2f%n", area);
         System.out.printf("周长：%.2f%n", perimeter);
-
 
     }
 }
