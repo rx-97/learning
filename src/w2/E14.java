@@ -2,7 +2,6 @@ package w2;
 
 import java.util.Arrays;
 
-import static w2.E12.reverse;
 
 public class E14 {
     public static void main(String[] args) {
@@ -14,12 +13,12 @@ public class E14 {
         System.out.println("reversed = " + Arrays.toString(reverseCopy(arr)));
     }
 
-    private static long[] reverseCopy(int[] arr) {
+    private static int[] reverseCopy(int[] arr) {
         long[] res = new long[arr.length];
         for (int i = 0; i < arr.length; i++) {
             res[i] = arr[arr.length - 1 - i];
         }
-        return res;
+        return new int[arr.length];
     }
 
     static int sum(int[] a) {

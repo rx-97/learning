@@ -4,6 +4,8 @@ import java.util.Scanner;
 
 public class E7 {
     public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("请输入成绩：");
         int score = sc.nextInt();
 
 // 版本 1：if-else
