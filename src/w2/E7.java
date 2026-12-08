@@ -24,7 +24,7 @@ public class E7 {
         };
 
         System.out.println("if-else: " + grade1);
-        System.out.println("switch : " + grade2);git add src\w2\E7.java
+        System.out.println("switch : " + grade2);
 
     }
 }
