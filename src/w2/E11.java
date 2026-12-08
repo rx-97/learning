@@ -25,11 +25,6 @@ public class E11 {
             if (arr[i] < min) min = arr[i];
         }
 
-        if (arr.length == 0) {
-            System.out.println("数组为空");
-            return;
-        }
-
         System.out.println(sum);//求i和
         System.out.println(avg);
         System.out.println(max);

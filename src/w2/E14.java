@@ -14,11 +14,11 @@ public class E14 {
     }
 
     private static int[] reverseCopy(int[] arr) {
-        long[] res = new long[arr.length];
+        int[] res = new int[arr.length];
         for (int i = 0; i < arr.length; i++) {
             res[i] = arr[arr.length - 1 - i];
         }
-        return new int[arr.length];
+        return res;
     }
 
     static int sum(int[] a) {
