@@ -10,7 +10,6 @@ public class E18 {
         }
         long endTime = System.nanoTime();
         long elapsedTime = endTime - startTime;
-        System.out.println(elapsedTime);
 
         long startTime2 = System.nanoTime();
         StringBuilder sb = new StringBuilder();
@@ -20,8 +19,8 @@ public class E18 {
         long endTime2 = System.nanoTime();
         long elapsedTime2 = endTime2 - startTime2;
 
-        System.out.println(elapsedTime2);
         System.out.println("String+=耗时 " + elapsedTime + " ns");
         System.out.println("append耗时 " + elapsedTime2 + " ns");
+
     }
 }

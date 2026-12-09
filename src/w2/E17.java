@@ -21,9 +21,7 @@ public class E17 {
         }else
             System.out.println("No");
 
-
-        System.out.println(reverse);
-
         scanner.close();
+
     }
 }

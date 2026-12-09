@@ -14,6 +14,6 @@ public class E19 {
         }
 
         String code = stringBuilder.toString();
-        System.out.println("4位验证码为"+code);
+        System.out.println("验证码：" + code);
     }
 }
