@@ -13,12 +13,12 @@ public class E21{
         double avg = (double)sum / nums.length;
 //        int avg = sum / nums.length;
         System.out.println("平均值：" + avg);
-////
-//        int len = 0;
-//        if(str != null){
-//            len = str.length();
-//        }
-////        int len = str.length();
-//        System.out.println("字符串长度=" + len);
+//
+        int len = 0;
+        if(str != null){
+            len = str.length();
+        }
+//        int len = str.length();
+        System.out.println("字符串长度=" + len);
     }
 }
