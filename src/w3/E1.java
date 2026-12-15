@@ -13,7 +13,7 @@ public class E1 {
         s2.introduce();
         s3.introduce();
 
-        System.out.println("一共创建学生数量：" + Student.count);
+        System.out.println("一共创建学生数量：" + Student.getCount());
 
         s3.setName("王五");
         s3.setAge(19);

@@ -1,19 +1,23 @@
 package w3;
-public class Student {
-    String name;
-    int age;
-    double score;
 
-    public static int count = 0;
+public class Student {
+    private String name;
+    private int age;
+    private double score;
+    private static int count = 0;
+
+    public static int getCount() {
+        return count;
+    }
 
     public Student() {
         this("未知姓名", 0, 0.0);   // this()调用本类其他构造，必须第一行
     }
 
     public Student(String name, int age, double score) {
-        this.name = name;
-        this.age = age;
-        this.score = score;
+        setName(name);
+        setAge(age);
+        setScore(score);
         count++;
     }
 
