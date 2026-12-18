@@ -1,10 +1,12 @@
 package w3;
+
 public class E2 {
     public static void main(String[] args) {
         animalTest();
     }
 
-    public static void animalTest(){
+    public static void animalTest() {
+//       向上转型
         Animal cat = new Cat("咪咪");
         Animal dog = new Dog("旺财");
 
