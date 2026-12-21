@@ -33,9 +33,9 @@ public class Student2 {
 
     public void setScore(int score) {
         if (score > 100||score<0) {
-            throw new IllegalArgumentException();
-        }else
-            this.score = score;
+            throw new IllegalArgumentException("分数必须在 0~100");
+        }
+        this.score = score;
     }
 
     @Override
