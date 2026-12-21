@@ -12,11 +12,11 @@ public class E4 {
         studentList.add(new Student2(1002, "李四", 76));
         studentList.add(new Student2(1003, "王五", 92));
         studentList.add(new Student2(1004, "赵六", 59));
-        arraylistDemo(studentList);
-        hasmapDemo(studentList);
+        arrayListDemo(studentList);
+        hashMapDemo(studentList);
     }
 
-    private static void arraylistDemo(ArrayList<Student2> studentList) {
+    private static void arrayListDemo(ArrayList<Student2> studentList) {
 
 
         System.out.println("==全部学生列表==");
@@ -33,7 +33,7 @@ public class E4 {
         while (it.hasNext()) {
             Student2 student = it.next();
             System.out.println(student);
-            if (student.score < 60) {
+            if (student.getScore() < 60) {
                 it.remove();
             }
         }
@@ -41,14 +41,14 @@ public class E4 {
         System.out.println(studentList);
 
 ////        removeIf 删除
-        studentList.removeIf(student2 -> student2.score<80);
+        studentList.removeIf(student2 -> student2.getScore() <80);
         System.out.println("\n===== removeIf 删掉小于80分 =====");
         System.out.println(studentList);
     }
-    private static void hasmapDemo(ArrayList<Student2> studentList) {
+    private static void hashMapDemo(ArrayList<Student2> studentList) {
         Map<Integer, Student2> stuMap = new HashMap<>();
         for (Student2 s : studentList) {
-            stuMap.put(s.id, s);
+            stuMap.put(s.getId(), s);
         }
         System.out.println(stuMap);
         System.out.println("\n===== HashMap 根据学号查询 =====");
